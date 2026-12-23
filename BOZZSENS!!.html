@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BOZZSENSI • BOZZREGEDIT</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  min-height:100vh;
+  font-family:Arial,Helvetica,sans-serif;
+  color:#fff;
+  background:
+    radial-gradient(circle at 50% 28%,rgba(150,0,0,.24),transparent 34%),
+    radial-gradient(circle at 50% 75%,rgba(255,0,0,.10),transparent 38%),
+    #050505;
+  display:flex;align-items:center;justify-content:center;
+  overflow-x:hidden;
+}
+body:before{
+  content:"";position:fixed;inset:-30%;
+  background:radial-gradient(circle,rgba(255,0,0,.08),transparent 45%);
+  animation:pulse 4s ease-in-out infinite;
+  pointer-events:none;
+}
+.card{
+  width:min(94%,520px);
+  padding:34px 22px 28px;
+  text-align:center;
+  border:1px solid rgba(255,0,0,.28);
+  border-radius:28px;
+  background:linear-gradient(180deg,rgba(20,20,20,.94),rgba(5,5,5,.97));
+  box-shadow:0 0 45px rgba(255,0,0,.12),inset 0 0 35px rgba(255,0,0,.04);
+  position:relative;
+}
+.badge{
+  display:inline-block;padding:8px 15px;border-radius:999px;
+  background:rgba(255,0,0,.08);border:1px solid rgba(255,0,0,.25);
+  font-size:12px;letter-spacing:2px;color:#ddd;margin-bottom:18px;
+}
+.logo{font-size:clamp(48px,13vw,78px);font-weight:1000;letter-spacing:-3px;line-height:.95}
+.bozz{
+  background:linear-gradient(90deg,#777,#fff,#a8a8a8,#fff,#666);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  background-size:250% auto;animation:shine 2.8s linear infinite;
+  text-shadow:0 0 16px rgba(255,255,255,.18);
+}
+.sensi{color:#f00000;text-shadow:0 0 8px #f00000,0 0 25px rgba(255,0,0,.65),0 0 50px rgba(255,0,0,.3)}
+.tag{margin-top:18px;font-size:17px;font-weight:800;letter-spacing:.8px}
+.flash{color:#ff1111;text-shadow:0 0 6px #ff0000,0 0 18px #ff0000;animation:flash .9s infinite}
+.regedit{margin-top:8px;color:#ff2020;font-weight:900;letter-spacing:5px;text-shadow:0 0 14px rgba(255,0,0,.8)}
+.optimize{margin:25px 0 20px;font-size:14px;font-weight:900;letter-spacing:2px;color:#eee;text-shadow:0 0 12px rgba(255,255,255,.25)}
+.buttons{display:grid;gap:12px}
+.btn{
+  display:block;text-decoration:none;color:#fff;font-weight:900;
+  padding:15px 18px;border-radius:15px;
+  border:1px solid rgba(255,0,0,.35);
+  background:linear-gradient(90deg,#160000,#350000,#160000);
+  box-shadow:0 0 18px rgba(255,0,0,.10);
+  transition:.2s transform,.2s box-shadow;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 25px rgba(255,0,0,.28)}
+.note{
+  margin-top:20px;text-align:left;font-size:11px;line-height:1.65;color:#aaa;
+  padding:14px;border-radius:14px;background:rgba(255,255,255,.025);
+  border:1px solid rgba(255,255,255,.07)
+}
+.footer{margin-top:20px;font-size:10px;color:#666;letter-spacing:1px}
+@keyframes shine{to{background-position:250% center}}
+@keyframes flash{0%,18%,22%,63%,100%{opacity:1}20%,21%,64%{opacity:.35}}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:.65}50%{transform:scale(1.08);opacity:1}}
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="badge">👑 🇱🇰 BOZZREGEDIT</div>
+  <div class="logo"><span class="bozz">BOZZ</span><span class="sensi">SENSI</span></div>
+  <div class="tag"><span class="flash">⚡</span> BOZZ IPhone Optimization <span class="flash">⚡</span></div>
+  <div class="regedit">REGEDIT</div>
+  <div class="optimize">✦ OPTIMIZE YOUR DEVICE ✦</div>
+
+  <div class="buttons">
+    <a class="btn" href="https://drive.google.com/file/d/1Yuw_zUTVNsKA_tVNczDg8QcwybTNWhN_/view?usp=share_link" target="_blank" rel="noopener">
+      📥DOWNLOD FILE
+    </a>
+    <a class="btn" href="https://www.icloud.com/shortcuts/37db2f5c9a564e799f7ac295aca8c1f3" target="_blank" rel="noopener">
+      IPHONE SHORTCUT
+    </a>
+    <a class="btn" href="https://www.tiktok.com/@a2k_bozz_editzz?_r=1&_t=ZS-9AE7nUyszr" target="_blank" rel="noopener">
+      🎵 TIKTOK — A2K BOZZ EDITZ
+    </a>
+  </div>
+
+  <div class="note">
+    <b>Note:</b> අපි ඔබට ජීවිත කාලය පුරාම ප්‍රවේශය ලබා දෙන අතර මිලදී ගැනීමෙන් පසු ඔබට නොමිලේ පැකේජ යාවත්කාලීන කිරීම් ලැබෙනු ඇත.
+    අපි අපගේ සංවේදක වෙත ප්‍රවේශය ලබා දෙන්නේ ඔබ ඒවා මිලදී ගන්නා උපාංගයෙන් පමණි.
+    ඔබ ඒවා කිසියම් හේතුවක් නිසා ප්‍රවේශය නොමැති උපාංගයකට එකතු කළහොත්, සැකසුම් සහ කේත ක්‍රියා නොකරන අතර මෙය සිදුවනු ඇතැයි අපි සහතික නොකරමු.
+  </div>
+  <div class="footer">BOZZSENSI • NETWORK / DEVICE OPTIMIZATION</div>
+</main>
+</body>
+</html>
